@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+dataset/raw/
+dataset/processed/
+*.keras
+*.h5
